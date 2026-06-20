@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+
+  <head>
+    <title>響應式網頁設計布局練習</title>
+    <link rel="stylesheet" href="style2.css">
+  </head>
+
+  <body>
+    <nav class="navbar">
+        <div class="logo" id="main-logo">12153203劉韋伶</div>
+        
+        <ul class="nav-link">
+            <li><a href='#'>台積電</a></li>
+            <li><a href='#'>台積電</a></li>
+            <li><a href='#'>台積電</a></li>
+            <li><a href='#'>台積電</a></li>
+            <li><a href='#' class="btn-chat">Contact Us</a></li>
+        </ul>
+
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 id="hero-title">我的未來，由<span class="highlight">Oliver</span>主宰</h1>
+            <p>這是我在東吳大學基礎網頁設計課的第一個自製網站，我將學習使使用響應式網頁設計的功能</p>
+
+        <div class="chat-box">
+          <input type="text" id="user-input" placeholder="輸入指令:您好、學校、功能...">
+          <button id="send-btn" class="btn-primary">發送指令</button>
+        </div>
+        <p id="ai-response">AI助理:等待指令中...</p>
+
+
+
+        <div class="hero-button">
+              <button class="btn-primary" onclick="changeColor()">變換顏色</button>
+              <button class="btn-secondary">查看原始碼</button>
+        </div>
+      </div>
+        <div class="hero-image">
+              <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&q=80&w=800
+">
+        </div>
+    </header>
+
+
+
+<div class="todo-container">
+    <h1>我的待辦事項</h1>
+    <input type="text" id="todo-input" placeholder="請輸入提醒事項">
+    <input type="datetime-local" id="todo-time">
+    <button onclick="addTodo()">確定新增</button>
+    <ul id="todo-list"></ul>
+</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
